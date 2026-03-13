@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+google-generativeai
+pandas
+python-multipart
+langchain
+langchain-google-genai
+langchain-community
+chromadb
+duckdb
+python-dotenv
+langgraph
+langgraph-checkpoint
+langgraph-checkpoint-sqlite
+pytest

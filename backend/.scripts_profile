@@ -1,0 +1,3 @@
+alias lint="ruff check . --fix"
+alias format="black ."
+alias check="lint && format"

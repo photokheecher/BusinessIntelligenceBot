@@ -1,0 +1,16 @@
+[tool.black]
+line-length = 88
+target-version = ['py313']
+include = '\.pyi?$'
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "I"]
+ignore = ["E501"] # Line too long (handled by black)
+
+[tool.ruff.lint.isort]
+combine-as-imports = true
+force-wrap-aliases = true

@@ -1,0 +1,26 @@
+{
+  "analysis_constraints": {
+    "default_top_n": 10,
+    "description": "Always limit 'Top' or 'Most' queries to this number unless the user specifies otherwise to keep charts readable."
+  },
+  "presentation_rules": {
+    "prefer_identity_names": true,
+    "description": "If the schema contains a 'name' or 'title' column for an entity (like product_name), always project that alongside or instead of an ID for better UX.",
+    "identity_mapping": {
+      "product_id": "product_name",
+      "category_id": "product_category"
+    }
+  },
+  "visualization_best_practices": {
+    "max_pie_slices": 6,
+    "min_line_trend_points": 2,
+    "bar_chart_threshold": 15,
+    "prefer_composed_for_dual_view": true,
+    "description": "Rules for choosing specific charts. Use ComposedChart for 'Dual-View' requests (e.g., Line + Bar for the same metric)."
+  },
+  "monetary_format": {
+    "currency_symbol": "$",
+    "decimal_places": 2,
+    "rounding_rule": "ROUND(col, 2)"
+  }
+}
