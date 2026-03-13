@@ -54,7 +54,7 @@ The backend runs the LangGraph engine and the FastAPI server.
    Open the `.env` file and add your Google API key.
    ```env
    GOOGLE_API_KEY=your_actual_gemini_api_key_here
-   MODEL_NAME=gemini-1.5-flash
+   MODEL_NAME=gemini-2.5-flash
    EMBEDDING_MODEL_NAME=models/gemini-embedding-001
    ```
 
